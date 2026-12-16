@@ -1,0 +1,33 @@
+{
+  "name": "@local/dsh-warm-white",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm white surfaces for DeepSeek Harness: the transcript paper, sidebar, cards, inputs, menus and code blocks use a warm neutral palette, while text, accent colours, borders, fonts, layout and dark mode stay untouched.",
+  "keywords": ["deepseek-harness", "dsh-plugin", "theme", "warm-white"],
+  "license": "MIT",
+  "homepage": "https://github.com/da3456/dsh-warm-white#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/da3456/dsh-warm-white.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-theme"]
+    }
+  }
+}
