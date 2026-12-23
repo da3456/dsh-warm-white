@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Warm white">
-  <rect width="64" height="64" rx="14" fill="#F1F1EE"/>
-  <path d="M0 14A14 14 0 0 1 14 0h6v64h-6A14 14 0 0 1 0 50Z" fill="#E8E8E5"/>
-  <rect x="9" y="13" width="4" height="4" rx="2" fill="#C9C8C0"/>
-  <rect x="9" y="22" width="4" height="4" rx="2" fill="#D5D4CE"/>
-  <rect x="9" y="31" width="4" height="4" rx="2" fill="#D5D4CE"/>
-  <rect x="9" y="40" width="4" height="4" rx="2" fill="#D5D4CE"/>
-  <rect x="23" y="13" width="28" height="16" rx="5" fill="#F7F7F6" stroke="#E0DFD9" stroke-width="1.5"/>
-  <rect x="28" y="19" width="18" height="2.5" rx="1.25" fill="#C9C8C0"/>
-  <rect x="28" y="24" width="11" height="2.5" rx="1.25" fill="#DBDAD4"/>
-  <rect x="23" y="34" width="21" height="15" rx="5" fill="#EFEFEC" stroke="#E0DFD9" stroke-width="1.5"/>
-  <rect x="28" y="39.5" width="12" height="2.5" rx="1.25" fill="#C9C8C0"/>
-  <rect x="28" y="44.5" width="7" height="2.5" rx="1.25" fill="#DBDAD4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <circle cx="18" cy="18" r="4.5" fill="url(#warm-white-sun)"/>
+  <g stroke="url(#warm-white-sun)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M25 18H28.6"/>
+    <path d="M22.95 22.95L25.495 25.495"/>
+    <path d="M18 25V28.6"/>
+    <path d="M13.05 22.95L10.495 25.495"/>
+    <path d="M11 18H7.4"/>
+    <path d="M13.05 13.05L10.495 10.495"/>
+    <path d="M18 11V7.4"/>
+    <path d="M22.95 13.05L25.495 10.495"/>
+  </g>
+  <defs>
+    <linearGradient id="warm-white-sun" x1="8" y1="7.4" x2="27" y2="28.6" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
 </svg>
