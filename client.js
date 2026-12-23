@@ -7,13 +7,13 @@
  * touched: an override row carries the same `dark` value DSH ships, so dark mode stays verbatim.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-warm-white',
+  id: '@da3456/dsh-warm-white',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
 
-    const SOURCE = '@local/dsh-warm-white';
-    const NS = '@local/dsh-warm-white';
+    const SOURCE = '@da3456/dsh-warm-white';
+    const NS = '@da3456/dsh-warm-white';
     const STORAGE_KEY = 'dsh-warm-white.paper';
     const SYSTEM = 'system';
     const DEFAULT_PAPER = '#F1F1EE';

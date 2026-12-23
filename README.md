@@ -15,9 +15,10 @@ The repository root is the package root:
 git+https://github.com/da3456/dsh-warm-white.git#<commit SHA>
 ```
 
-Remove the existing `warm-white` plugin in Plugins, then give that spec to `plugin_manager`
-`install_bundle`. `engines.dsh` is pinned to `^0.3.0-rc.3`, so a mismatched DSH version refuses the
-bundle instead of loading an incompatible theme layer.
+Remove the existing `warm-white` plugin in Plugins (including any earlier `@local/dsh-warm-white`
+install), then give that spec to `plugin_manager` `install_bundle`. The package is now named
+`@da3456/dsh-warm-white`, and `engines.dsh` requires `^0.4.0-alpha.1` (verified on 0.4.0-alpha.1),
+so a mismatched DSH version refuses the bundle instead of loading an incompatible theme layer.
 
 ## Settings
 

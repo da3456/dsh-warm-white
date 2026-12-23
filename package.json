@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-warm-white",
-  "version": "0.1.0",
+  "name": "@da3456/dsh-warm-white",
+  "version": "0.2.0",
   "private": true,
   "description": "Warm white surfaces for DeepSeek Harness: the transcript paper, sidebar, cards, inputs, menus and code blocks use a warm neutral palette, while text, accent colours, borders, fonts, layout and dark mode stay untouched.",
   "keywords": ["deepseek-harness", "dsh-plugin", "theme", "warm-white"],
@@ -11,7 +11,7 @@
     "url": "git+https://github.com/da3456/dsh-warm-white.git"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.3"
+    "dsh": "^0.4.0-alpha.1"
   },
   "type": "module",
   "main": "./index.js",
